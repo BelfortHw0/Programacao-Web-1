@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro F. Belfort | Página Inicial</title>
+    <style>
+        .Nome {
+            display: flex;
+            justify-content: center;
+            /* Centraliza horizontalmente */
+            align-items: center;
+            /* Centraliza verticalmente */
+            min-height: 50px;
+            /* Garante altura para visualização */
+            font-size: larger;
+            font-family: sans-serif;
+        }
+
+        .Matrícula {
+            display: flex;
+            justify-content: center;
+            font-size: large;
+            font-family: sans-serif;
+        }
+
+        .Atividades {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            margin-top: 20px;
+        }
+
+        .Foto {
+            display: block;
+            margin: 0 auto;
+            width: 150px;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .Rodapé {
+            margin-top: 180px;
+            margin-right: 180px;
+        }
+
+        .Direitos {
+            margin: 16px 0;
+            text-align: center;
+        }
+
+        .BarraLateral {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 180px;
+            height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+            background-color: #eeeeee;
+            font-family: sans-serif;
+        }
+
+        .BarraLateral a {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .Conteudo {
+            flex: 1;
+            margin-right: 180px;
+            padding: 20px;
+        }
+    </style>
+
+    <meta name="Descrição"
+        content="Página inicial para acessar as atividades realizadas pelo aluno Pedro Fabiano durante a disciplina de Programação Web 1, ministrada pelo Professor Antonilson Alcântara">
+</head>
+
+<body>
+
+    <aside class="BarraLateral">
+        <h2>Tutoriais</h2>
+
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+            Documentação Oficial HTML
+        </a>
+    </aside>
+
+    <main class="Conteudo">
+        <div>
+            <img class="Foto" src="WhatsApp Image 2026-08-28 at 15.45.56.jpeg" alt="Foto de currículo">
+
+            <header class="Nome">
+                Pedro Fabiano Belfort de Araújo Gondim
+            </header>
+
+            <header class="Matrícula">
+                Matrícula: 20260013287
+            </header>
+        </div>
+
+        <nav class="Atividades">
+            <a href="currículo atv1.html" target="_blank">Atividade 1</a>
+            <!-- Colocar o hiperlink para a atividade 2-->
+        </nav>
+    </main>
+
+    <footer class="Rodapé">
+        <p class="Direitos">
+            Todos os direitos reservados. 2026. Pedro F. Belfort
+        </p>
+    </footer>
+</body>
+
+</html>
