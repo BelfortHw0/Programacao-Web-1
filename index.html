@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -79,10 +79,37 @@
             margin-right: 180px;
             padding: 20px;
         }
+
+        @media (max-width: 600px) {
+            /* formatação em celulares (dispositivos móveis no geral) */
+            .BarraLateral {
+                position: static;
+                width: auto;
+                height: auto;
+            }
+            .Conteudo {
+                margin-right: 0;
+                padding: 16px;
+            }
+            .Rodapé {
+                margin: 20px 0 0;
+            }
+            .Foto {
+                max-width: 100%;
+                height: auto;
+            }
+            .Atividades {
+                flex-wrap: wrap;
+                gap: 12px;
+                text-align: center;
+            }
+        }
     </style>
 
     <meta name="Descrição"
         content="Página inicial para acessar as atividades realizadas pelo aluno Pedro Fabiano durante a disciplina de Programação Web 1, ministrada pelo Professor Antonilson Alcântara">
+    <meta>
+
 </head>
 
 <body>
