@@ -92,6 +92,31 @@
         }
 
         @media (max-width: 700px) {
+            .header-top {
+                flex-direction: column;
+                /* coloca os elementos um abaixo do outro*/
+                text-align: center;
+                /* Centraliza o nome*/
+            }
+
+            .title-block {
+                width: 100%;
+                /*Usa toda a largura disponível*/
+            }
+
+            .contact {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                /* Cria espaço entre os contatos*/
+                margin-top: 20px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+                /*Reduz o tamanho do nome no celular*/
+            }
+
             .page {
                 margin: 0;
             }
