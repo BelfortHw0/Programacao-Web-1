@@ -7,15 +7,12 @@
     <title>Currículo | Pedro Fabiano Belfort de Araújo Gondim</title>
     <style>
         :root {
-            --ink: #1f2937;
-            --muted: #475569;
-            --accent: #2563eb;
-            --accent-dark: #1d4ed8;
-            --light: #dbeafe;
             --bg: #edf3ff;
             --card: #ffffff;
-            --header-start: #0f172a;
-            --header-end: #2563eb;
+            --text: #1f2937;
+            --muted: #475569;
+            --primary: #2563eb;
+            --light: #dbeafe;
             --shadow: rgba(15, 23, 42, 0.18);
         }
 
@@ -26,8 +23,8 @@
         body {
             margin: 0;
             font-family: Arial, Helvetica, sans-serif;
-            color: var(--ink);
             background: var(--bg);
+            color: var(--text);
             line-height: 1.6;
         }
 
@@ -41,7 +38,7 @@
         header {
             padding: 52px 58px 42px;
             color: white;
-            background: linear-gradient(120deg, var(--header-start), var(--header-end));
+            background: linear-gradient(120deg, #0f172a, var(--primary));
         }
 
         .header-top {
@@ -56,89 +53,27 @@
             border-radius: 50%;
             object-fit: cover;
             border: 4px solid rgba(255, 255, 255, 0.35);
-            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.25);
-            background: #dbeafe;
-            flex-shrink: 0;
-        }
-
-        .title-block {
-            flex: 1;
         }
 
         h1 {
-            margin: 0 0 8px;
-            font-size: clamp(2rem, 5vw, 3.2rem);
-            line-height: 1.1;
+            margin: 0 0 18px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--light);
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
         }
 
-        header p {
-            margin: 0;
-            font-size: 1.2rem;
-            opacity: .92;
-        }
-
-        .contact {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px 24px;
-            margin-top: 24px;
-            font-size: .95rem;
-        }
-
-        .contact span {
-            opacity: .92;
+        p,
+        li {
+            color: var(--muted);
         }
 
         main {
             display: grid;
             grid-template-columns: 1.6fr 1fr;
-            gap: 42px;
+            gap: 22px;
             padding: 44px 58px 58px;
-        }
-
-        section {
-            margin-bottom: 30px;
-        }
-
-        h2 {
-            margin: 0 0 18px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid var(--light);
-            color: var(--accent);
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            letter-spacing: .08em;
-        }
-
-        h3 {
-            margin: 0 0 3px;
-            font-size: 1.05rem;
-            font-weight: 400;
-        }
-
-        p {
-            margin: 0 0 14px;
-            color: var(--muted);
-        }
-
-        .item {
-            margin-bottom: 24px;
-        }
-
-        .date {
-            color: var(--accent);
-            font-size: .9rem;
-            font-weight: bold;
-        }
-
-        ul {
-            margin: 8px 0 0;
-            padding-left: 20px;
-            color: var(--muted);
-        }
-
-        li {
-            margin-bottom: 5px;
         }
 
         .tag-list {
@@ -151,14 +86,9 @@
             padding: 7px 12px;
             border-radius: 20px;
             background: #e0ecff;
-            color: var(--accent-dark);
-            font-size: .9rem;
+            color: var(--primary);
+            font-size: 0.9rem;
             font-weight: 600;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
         }
 
         @media (max-width: 700px) {
@@ -176,17 +106,6 @@
                 display: block;
             }
         }
-
-        @media print {
-            body {
-                background: white;
-            }
-
-            .page {
-                margin: 0;
-                box-shadow: none;
-            }
-        }
     </style>
 </head>
 
@@ -194,9 +113,7 @@
     <div class="page">
         <header>
             <div class="header-top">
-                <img class="profile-photo"
-                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
-                    alt="Foto de Pedro">
+                <img class="profile-photo" src="WhatsApp Image 2026-08-28 at 15.45.56.jpeg" alt="Foto de Pedro">
                 <div class="title-block">
                     <h1>Pedro Fabiano Belfort<br>de Araújo Gondim</h1>
                     <p>Estudante de Engenharia de Software</p>
@@ -206,7 +123,7 @@
                 <span>📍 Belém, PA</span>
                 <span>✉️ pedrofabianogondim2gmail.com</span>
                 <span>📞 (91) 99191-9548</span>
-                <span>💻 <a href="https://github.com/BelfortHw0" target="_blank">GitHub</a></span>      
+                <span>💻 <a href="https://github.com/BelfortHw0" target="_blank">GitHub</a></span>
             </div>
         </header>
         <main>
@@ -220,7 +137,7 @@
                 <section>
                     <h2>Formação acadêmica</h2>
                     <div class="item">
-                        <h3>Cursando Engenharia de Software</h3>
+                        <p>Cursando Engenharia de Software</p>
                         <p>Universidade do Estado do Pará — UEPA</p>
                         <span class="date">Em andamento</span>
                     </div>
