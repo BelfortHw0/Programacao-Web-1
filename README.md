@@ -1,39 +1,38 @@
 # Programação Web 1
 
-Atividades desenvolvidas para a disciplina de Programação Web 1.
-
-## Conteúdo
-
-- `index.html`: página inicial que reúne as atividades.
-- `currículo atv1.html`: atividade de criação de um currículo responsivo com HTML e CSS.
-- `conteudoembutido.html`: atividade com conteúdo incorporado.
-- `formulario.html`: atividade de formulário.
-- `experiencia.html`: página com informações de experiência profissional.
-- `contato.html`: formulário de contato.
-- `WhatsApp Image 2026-08-28 at 15.45.56.jpeg`: imagem de perfil usada no site.
+Repositório destinado às atividades e projetos desenvolvidos na disciplina de **Programação Web 1**.
 
 ## Tecnologias
 
 - HTML5
 - CSS3
 
-## Como visualizar
+## Conteúdo
 
-Abra o arquivo `index.html` em um navegador. Para uma experiência de desenvolvimento melhor, use uma extensão de servidor local, como Live Server.
+Atualmente, o repositório contém atividades envolvendo:
 
-## Estrutura
+- Estruturação de páginas HTML
+- Criação de currículo
+- Formulários
+- Conteúdo incorporado
+- Página de experiência profissional
+- Página inicial do projeto
 
-```text
-.
-├── index.html
-├── currículo atv1.html
-├── conteudoembutido.html
-├── formulario.html
-├── experiencia.html
-├── contato.html
-└── WhatsApp Image 2026-08-28 at 15.45.56.jpeg
+## Como executar
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/BelfortHw0/Programacao-Web-1.git
 ```
+
+2. Abra a pasta do projeto.
+
+3. Execute o arquivo `index.html` em um navegador.
+
+Também é possível utilizar o **Live Server** no VS Code para visualizar as páginas durante o desenvolvimento.
 
 ## Status
 
-Em desenvolvimento — novas atividades da disciplina podem ser adicionadas ao repositório.
+Projeto em desenvolvimento para a disciplina de Programação Web 1.
+
+Novas atividades e conteúdos serão adicionados conforme o avanço da disciplina.
