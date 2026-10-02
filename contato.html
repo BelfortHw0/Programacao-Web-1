@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Pedro Fabiano Belfort</title>
+    <style>
+        body {
+            max-width: 720px;
+            margin: 40px auto;
+            padding: 24px;
+            color: #1f2937;
+            background: #edf3ff;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        main {
+            padding: 32px;
+            background: #ffffff;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+
+        .campo {
+            margin-bottom: 18px;
+        }
+
+        label,
+        legend {
+            font-weight: 600;
+        }
+
+        input:not([type="radio"]),
+        textarea {
+            display: block;
+            width: 100%;
+            margin-top: 6px;
+            padding: 10px;
+            border: 1px solid #94a3b8;
+            border-radius: 4px;
+            font: inherit;
+        }
+
+        fieldset {
+            margin: 0 0 18px;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+        }
+
+        fieldset label {
+            margin-right: 16px;
+            font-weight: 400;
+        }
+
+        button {
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 4px;
+            color: #ffffff;
+            background: #2563eb;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                margin: 0;
+                padding: 12px;
+            }
+
+            main {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Entre em contato</h1>
+        <form action="#" method="get">
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="campo">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" autocomplete="tel">
+            </div>
+
+            <fieldset>
+                <legend>Você é recrutador?</legend>
+                <label><input type="radio" name="recrutador" value="sim" required> Sim</label>
+                <label><input type="radio" name="recrutador" value="nao"> Não</label>
+            </fieldset>
+
+            <div class="campo">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+            </div>
+
+            <button type="submit">Enviar mensagem</button>
+        </form>
+        <p><a href="index.html">Voltar à página principal</a></p>
+    </main>
+</body>
+
+</html>

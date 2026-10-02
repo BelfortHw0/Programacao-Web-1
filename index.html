@@ -49,7 +49,7 @@
 
         .Rodapé {
             margin-top: 180px;
-            margin-right: 180px;
+            margin-right: 300px;
         }
 
         .Direitos {
@@ -61,7 +61,7 @@
             position: fixed;
             top: 0;
             right: 0;
-            width: 180px;
+            width: 300px;
             height: 100vh;
             padding: 20px;
             box-sizing: border-box;
@@ -76,31 +76,77 @@
 
         .Conteudo {
             flex: 1;
-            margin-right: 180px;
+            margin-right: 300px;
             padding: 20px;
         }
+
         @media (max-width: 600px) {
             .BarraLateral {
                 position: static;
                 width: auto;
                 height: auto;
             }
+
             .Conteudo {
                 margin-right: 0;
                 padding: 16px;
             }
+
             .Rodapé {
                 margin: 20px 0 0;
             }
+
             .Foto {
                 max-width: 100%;
                 height: auto;
             }
+
             .Atividades {
                 flex-wrap: wrap;
                 gap: 12px;
                 text-align: center;
             }
+        }
+
+        .BarraLateral table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-size: 13px;
+            color: #26332f;
+        }
+
+        .BarraLateral th,
+        .BarraLateral td {
+            border: 1px solid #c6d0cb;
+            padding: 8px 6px;
+            text-align: left;
+            vertical-align: top;
+            overflow-wrap: anywhere;
+        }
+
+        .BarraLateral th {
+            background-color: #dce7e1;
+            color: #243e35;
+        }
+
+        .BarraLateral tbody tr:nth-child(even) {
+            background-color: #f7f9f8;
+        }
+
+        .BarraLateral td:nth-child(2) {
+            white-space: nowrap;
+        }
+
+        .BarraLateral td a {
+            display: inline;
+            margin: 0;
+            color: #176b59;
+            font-weight: 600;
+        }
+
+        .BarraLateral td a:hover {
+            text-decoration-thickness: 2px;
         }
     </style>
 
@@ -113,9 +159,38 @@
     <aside class="BarraLateral">
         <h2>Tutoriais</h2>
 
-        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
             Documentação Oficial HTML
         </a>
+
+        <h2>Vídeos Favoritos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Nome</th>
+                    <th scope="col">Duração</th>
+                    <th scope="col">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mesa Redundante</td>
+                    <td>10:20</td>
+                        <td><a href="https://youtu.be/vN044Nqzlqk?si=zJm-Tjmx-KpYZ1mW">Abrir vídeo</a></td>
+                </tr>
+                <tr>
+                    <td>Gravity (Live in L.A.)</td>
+                    <td>7:51</td>
+                    <td><a href="https://youtu.be/dBFW8OvciIU" target="_blank">Abrir vídeo</a></td>
+                </tr>
+                <tr>
+                    <td>
+                        Mountain - Mississippi Queen(Apenas Um Show)</td>
+                    <td>1:36</td>
+                    <td><a href="https://youtu.be/by3AOozgMd0" target="_blank">Abrir vídeo</a></td>
+                </tr>
+            </tbody>
+        </table>
     </aside>
 
     <main class="Conteudo">
@@ -132,9 +207,8 @@
         </div>
 
         <nav class="Atividades">
-            <a href="currículo atv1.html" target="_blank">Atividade 1 - Currículo</a>
-            <a href="experiencia.html" target="_blank">Atividade 2 - Experiência profissional</a>
-            <a href="contato.html">Atividade 2 - Contato</a>
+            <a href="currículo atv1.html">Atividade 1 - Currículo</a>
+            <a href="experiencia.html">Atividade 2 - Experiência profissional e contato</a>
         </nav>
     </main>
 
