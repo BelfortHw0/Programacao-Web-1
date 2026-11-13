@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Título da página: Atividade 1 CSS</h1>
+        <figure>
+            <img class="FotoDijkstra"
+                src="https://horizontes.sbc.org.br/wp-content/uploads/2017/10/Dijkstra-225x300.jpg"
+                alt="Edsger Dijkstra">
+            <figcaption id="desc">Foto de Edsger Dijkstra</figcaption>
+        </figure>
+    </header>
+    <nav>
+        <ul>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+            <li>Item 4</li>
+            <li>Item 5</li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Algoritmo de Dijkstra em Grafos</h2>
+            <article>
+                <h3>1. Conceitos e Fundamentos do Algoritmo de Dijkstra </h3>
+                <p>O Algoritmo de Dijkstra é um método utilizado na teoria dos grafos para encontrar o caminho mais
+                    curto entre um vértice de origem e os demais vértices de um grafo. Ele foi desenvolvido pelo
+                    cientista da computação Edsger W. Dijkstra, em 1956, e é bastante utilizado em problemas que
+                    envolvem deslocamentos e conexões.</p>
+                <p>Esse algoritmo funciona em grafos ponderados, ou seja, grafos cujas arestas possuem valores chamados
+                    de pesos, que podem representar distâncias, custos ou tempos. Seu principal objetivo é encontrar o
+                    caminho que apresenta a menor soma desses pesos.</p>
+            </article>
+            <article>
+                <h3>1.2 Como funcionam os grafos no algoritmo?</h3>
+                <p>Um grafo é uma estrutura formada por vértices, que representam pontos ou elementos, e arestas, que
+                    representam as conexões entre eles. No Algoritmo de Dijkstra, essas conexões possuem pesos que
+                    indicam o custo para sair de um vértice e chegar a outro.</p>
+                <p>Para que o algoritmo funcione corretamente, os pesos das arestas devem ser não negativos, ou seja,
+                    não podem apresentar valores negativos. Os grafos podem ser direcionados, quando as conexões possuem
+                    um sentido específico, ou não direcionados, quando a ligação pode ocorrer nos dois sentidos.</p>
+            </article>
+            <article>
+                <h3>1.3 Importância do Algoritmo de Dijkstra</h3>
+                <p>O Algoritmo de Dijkstra é importante porque permite encontrar rotas mais eficientes em diferentes
+                    situações. Ele ajuda a resolver problemas que envolvem a escolha do menor caminho entre vários
+                    pontos conectados, reduzindo custos e otimizando deslocamentos.</p>
+                <p>Além disso, é um algoritmo fundamental no estudo de estruturas de dados e da teoria dos grafos, sendo
+                    utilizado como base para compreender outros métodos de busca e otimização de caminhos em sistemas
+                    computacionais.</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>2. Funcionamento e Aplicações do Algoritmo de Dijkstra</h2>
+            <article>
+                <h3>2.1 Etapas de funcionamento do algoritmo</h3>
+                <p>O funcionamento do Algoritmo de Dijkstra começa com a escolha de um vértice de origem. Inicialmente,
+                    a distância desse vértice é definida como zero, enquanto as distâncias dos demais vértices são
+                    consideradas infinitas, pois ainda não foram calculadas.</p>
+                <p>Em seguida, o algoritmo analisa os vértices vizinhos e verifica se existe um caminho com menor custo
+                    para alcançá-los. A cada etapa, seleciona o vértice não visitado que possui a menor distância
+                    conhecida e atualiza os valores dos seus vizinhos. Esse processo continua até que todos os vértices
+                    alcançáveis sejam analisados ou que o destino desejado seja encontrado.</p>
+            </article>
+            <article>
+                <h3>2.2 Exemplo prático de utilização</h3>
+                <p>Imagine que uma pessoa deseja encontrar o caminho mais curto entre sua casa e um determinado local,
+                    passando por diferentes ruas. Cada rua representa uma aresta do grafo, enquanto os cruzamentos
+                    representam os vértices. Os pesos podem representar a distância em metros ou quilômetros.</p>
+                <p>O Algoritmo de Dijkstra analisa as possibilidades de caminhos e calcula qual deles possui a menor
+                    distância total. Dessa forma, consegue indicar a melhor rota, considerando os valores atribuídos às
+                    conexões entre os pontos.</p>
+            </article>
+            <article>
+                <h3>2.3 Aplicações e limitações do algoritmo</h3>
+                <p>O Algoritmo de Dijkstra possui diversas aplicações práticas, como em aplicativos de navegação,
+                    sistemas de transporte, redes de computadores e planejamento de rotas. Também pode ser utilizado
+                    para encontrar caminhos de menor custo em redes de comunicação e outros sistemas que envolvem pontos
+                    interligados.</p>
+                <p>Apesar de sua eficiência, o algoritmo apresenta algumas limitações. A principal é que não funciona
+                    corretamente quando existem arestas com pesos negativos. Além disso, em grafos muito grandes, pode
+                    exigir maior processamento e memória, dependendo da implementação utilizada. Mesmo assim, continua
+                    sendo uma das técnicas mais importantes para encontrar caminhos mínimos em grafos.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>© 2026 Atividade 1 CSS. Todos os direitos reservados.</footer>
+</body>
+
+</html>

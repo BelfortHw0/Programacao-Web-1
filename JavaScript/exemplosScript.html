@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerts usando Loops</title>
+    <script type="text/javascript">
+        alert("Hello, turma Programação WEB I!");
+    </script>
+    <script type="text/javascript">
+        document.write("A altura do conteúdo da janela é: " + window.innerHeight + "px. <br/>");
+        document.write("A largura do conteúdo da janela é: " + window.innerWidth + "px. <br/>");
+    </script>
+    <script type="text/javascript">
+        for (var i = 0; i < 5; i++) {
+            if (i != 4) {
+                alert("Hello World " + i + "!");
+            } else {
+                alert("Acabou o FOR");
+            }
+        }
+    </script>
+    <script type="text/javascript">
+        var i = 0;
+        while (i < 5) {
+            if (i != 4) {
+                alert("Hello World " + i + "!");
+            } else {
+                alert("Acabou o FOR");
+            }
+            i++;
+        }
+    </script>
+
+    <script type="text/javascript">
+        var i = 0;
+        do {
+            if (i != 4) {
+                alert("Hello World " + i + "!");
+            } else {
+                alert("Acabou o FOR");
+            }
+            i++;
+        } while (i < 5);
+    </script>
+
+</head>
+
+<body>
+
+</body>
+
+</html>

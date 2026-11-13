@@ -1,10 +1,16 @@
 <!DOCTYPE html>
+<!-- Declara que este documento é HTML5. -->
 <html lang="pt-BR">
+<!-- Página de contato do portfólio. -->
 
 <head>
+    <!-- Configura a codificação da página. -->
     <meta charset="UTF-8">
+    <!-- Ajusta a janela de visualização para telas menores. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador. -->
     <title>Contato | Pedro Fabiano Belfort</title>
+    <!-- Estilo visual do formulário de contato. -->
     <style>
         body {
             max-width: 720px;
@@ -81,37 +87,47 @@
 </head>
 
 <body>
+    <!-- Corpo da página com o formulário de contato. -->
     <main>
+        <!-- Conteúdo principal da seção de contato. -->
         <h1>Entre em contato</h1>
+        <!-- Formulário para envio de mensagem do visitante. -->
         <form action="#" method="get">
             <div class="campo">
+                <!-- Campo do nome do usuário. -->
                 <label for="nome">Nome</label>
                 <input type="text" id="nome" name="nome" autocomplete="name" required>
             </div>
 
             <div class="campo">
+                <!-- Campo do e-mail do usuário. -->
                 <label for="email">E-mail</label>
                 <input type="email" id="email" name="email" autocomplete="email" required>
             </div>
 
             <div class="campo">
+                <!-- Campo de telefone opcional. -->
                 <label for="telefone">Telefone</label>
                 <input type="tel" id="telefone" name="telefone" autocomplete="tel">
             </div>
 
             <fieldset>
+                <!-- Agrupa opções de recrutador ou visitante. -->
                 <legend>Você é recrutador?</legend>
                 <label><input type="radio" name="recrutador" value="sim" required> Sim</label>
                 <label><input type="radio" name="recrutador" value="nao"> Não</label>
             </fieldset>
 
             <div class="campo">
+                <!-- Área para escrever a mensagem. -->
                 <label for="mensagem">Mensagem</label>
                 <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
             </div>
 
+            <!-- Botão para enviar o formulário. -->
             <button type="submit">Enviar mensagem</button>
         </form>
+        <!-- Link para voltar à página inicial. -->
         <p><a href="index.html">Voltar à página principal</a></p>
     </main>
 </body>
