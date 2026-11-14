@@ -1,0 +1,142 @@
+.Nome {
+    display: flex;
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+    min-height: 50px;
+    /* Garante altura para visualização */
+    font-size: larger;
+    font-family: sans-serif;
+}
+
+.Matrícula {
+    display: flex;
+    justify-content: center;
+    font-size: large;
+    font-family: sans-serif;
+}
+
+.Atividades {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+.Foto {
+    display: block;
+    margin: 0 auto;
+    width: 150px;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.Rodapé {
+    margin-top: 180px;
+    margin-right: 300px;
+}
+
+.Direitos {
+    margin: 16px 0;
+    text-align: center;
+}
+
+.BarraLateral {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #eeeeee;
+    font-family: sans-serif;
+}
+
+.BarraLateral a {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.Conteudo {
+    flex: 1;
+    margin-right: 300px;
+    padding: 20px;
+}
+
+.BarraLateral table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 13px;
+    color: #26332f;
+}
+
+.BarraLateral th,
+.BarraLateral td {
+    border: 1px solid #c6d0cb;
+    padding: 8px 6px;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.BarraLateral th {
+    background-color: #dce7e1;
+    color: #243e35;
+}
+
+.BarraLateral tbody tr:nth-child(even) {
+    background-color: #f7f9f8;
+}
+
+.BarraLateral td:nth-child(2) {
+    white-space: nowrap;
+}
+
+.BarraLateral td a {
+    display: inline;
+    margin: 0;
+    color: #176b59;
+    font-weight: 600;
+}
+
+.BarraLateral td a:hover {
+    text-decoration-thickness: 2px;
+}
+
+@media (max-width: 600px) {
+    .BarraLateral {
+        position: static;
+        width: auto;
+        height: auto;
+    }
+
+    .Conteudo {
+        margin-right: 0;
+        padding: 16px;
+    }
+
+    .Rodapé {
+        margin: 20px 0 0;
+    }
+
+    .Foto {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .Atividades {
+        flex-wrap: wrap;
+        gap: 12px;
+        text-align: center;
+    }
+}
