@@ -1,142 +1,148 @@
-.Nome {
-    display: flex;
-    justify-content: center;
-    /* Centraliza horizontalmente */
-    align-items: center;
-    /* Centraliza verticalmente */
-    min-height: 50px;
-    /* Garante altura para visualização */
-    font-size: larger;
-    font-family: sans-serif;
-}
+:root {
+    --black: #090909;
+    --dark: #171311;
+    --brown: #302019;
+    --wine: #681C19;
+    --red: #A33225;
+    --amber: #C87535;
+    --gold: #D9A45B;
+    --cream: #E8DCC8;
+    --muted: #93877C;
 
-.Matrícula {
-    display: flex;
-    justify-content: center;
-    font-size: large;
-    font-family: sans-serif;
-}
-
-.Atividades {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    align-items: center;
-    font-family: sans-serif;
-    margin-top: 20px;
-}
-
-.Foto {
-    display: block;
-    margin: 0 auto;
-    width: 150px;
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
 }
 
 body {
-    min-height: 100vh;
-    margin: 0;
+    background:
+        radial-gradient(ellipse at 70% 20%,
+            rgba(104, 28, 25, 0.22),
+            transparent 50%),
+        linear-gradient(135deg,
+            #171311,
+            #090909 75%);
+
+    color: var(--cream);
+    align-content: center;
+    text-align: center;
     display: flex;
     flex-direction: column;
-}
-
-.Rodapé {
-    margin-top: 180px;
-    margin-right: 300px;
-}
-
-.Direitos {
-    margin: 16px 0;
-    text-align: center;
-}
-
-.BarraLateral {
-    position: fixed;
-    top: 0;
-    right: 0;
-    width: 300px;
-    height: 100vh;
-    padding: 20px;
-    box-sizing: border-box;
-    background-color: #eeeeee;
-    font-family: sans-serif;
-}
-
-.BarraLateral a {
-    display: block;
-    margin-bottom: 15px;
-}
-
-.Conteudo {
-    flex: 1;
-    margin-right: 300px;
-    padding: 20px;
-}
-
-.BarraLateral table {
-    width: 100%;
-    border-collapse: collapse;
-    table-layout: fixed;
-    font-size: 13px;
-    color: #26332f;
-}
-
-.BarraLateral th,
-.BarraLateral td {
-    border: 1px solid #c6d0cb;
-    padding: 8px 6px;
-    text-align: left;
-    vertical-align: top;
-    overflow-wrap: anywhere;
-}
-
-.BarraLateral th {
-    background-color: #dce7e1;
-    color: #243e35;
-}
-
-.BarraLateral tbody tr:nth-child(even) {
-    background-color: #f7f9f8;
-}
-
-.BarraLateral td:nth-child(2) {
-    white-space: nowrap;
-}
-
-.BarraLateral td a {
-    display: inline;
+    min-height: 100vh;
     margin: 0;
-    color: #176b59;
-    font-weight: 600;
+    font-family: var(--font-body);
 }
 
-.BarraLateral td a:hover {
-    text-decoration-thickness: 2px;
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 76px;
+    margin-top: 20px;
+    padding: 0 7%;
+    box-sizing: border-box;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
 }
 
-@media (max-width: 600px) {
-    .BarraLateral {
-        position: static;
-        width: auto;
-        height: auto;
+.portfolio-nav {
+    margin: 0;
+}
+
+.portfolio-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(14px, 2vw, 30px);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.portfolio-nav a {
+    display: inline-block;
+    padding: 12px 0;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 2.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    border: 0;
+}
+
+.portfolio-nav a:not([aria-current="page"]):hover,
+.portfolio-nav a:not([aria-current="page"]):focus-visible {
+    color: var(--cream);
+    border-color: transparent;
+    background: transparent;
+}
+
+.portfolio-nav a[aria-current="page"] {
+    color: var(--gold);
+}
+
+.portfolio-nav a:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 5px;
+}
+
+img {
+    height: 300px;
+    width: 200px;
+    border-radius: 10%;
+    border-style: ridge;
+    border-color: var(--gold);
+}
+
+main {
+    flex-grow: 1;
+    padding-top: 32px;
+}
+
+#nome {
+    color: var(--gold);
+    font-family: var(--font-title);
+    font-size: x-large;
+}
+
+#matricula {
+    color: var(--muted);
+    font-size: large;
+}
+
+footer {
+    border-top: 1px solid var(--brown);
+    color: var(--muted);
+    padding: 14px;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        min-height: 56px;
+        margin-top: 16px;
+        padding: 0 6%;
     }
 
-    .Conteudo {
-        margin-right: 0;
-        padding: 16px;
+    .portfolio-nav {
+        width: 100%;
     }
 
-    .Rodapé {
-        margin: 20px 0 0;
-    }
-
-    .Foto {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .Atividades {
+    .portfolio-nav ul {
         flex-wrap: wrap;
-        gap: 12px;
-        text-align: center;
+        gap: 0 20px;
+        padding: 8px 0;
+    }
+
+    .portfolio-nav a {
+        padding: 12px 0;
+        font-size: 10px;
+    }
+
+    main {
+        padding-top: 24px;
     }
 }

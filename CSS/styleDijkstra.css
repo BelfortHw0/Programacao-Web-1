@@ -32,4 +32,12 @@ main {
     border: 2px solid #480c0c; /* Define a espessura, estilo e cor da borda */
     padding: 20px;           /* Espaço interno entre a borda e o conteúdo */
     margin: 20px;            /* Espaço externo (opcional) */
-}   
+}
+
+a {
+    text-decoration: none;
+    display: inline-block; 
+    border: 2px groove;
+    border-radius: 1%;
+    border-color: #480c0c;
+}

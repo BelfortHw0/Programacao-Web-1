@@ -1,14 +1,14 @@
 :root {
-    --ink: #1f2937;
-    --muted: #475569;
-    --accent: #2563eb;
-    --accent-dark: #1d4ed8;
-    --light: #dbeafe;
-    --bg: #edf3ff;
-    --card: #ffffff;
-    --header-start: #0f172a;
-    --header-end: #2563eb;
-    --shadow: rgba(15, 23, 42, 0.18);
+    --ink: #ffffff;
+    --muted: #ffffff;
+    --accent: #51462e;
+    --accent-dark: #2d2616;
+    --light: #51462e;
+    --bg: #13130e;
+    --card: #30322b;
+    --header-start: #2d2616;
+    --header-end: #51462e;
+    --shadow: rgba(19, 19, 14, 0.8);
 }
 
 * {
@@ -48,8 +48,8 @@ header {
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid rgba(255, 255, 255, 0.35);
-    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.25);
-    background: #dbeafe;
+    box-shadow: 0 8px 22px rgba(45, 38, 22, 0.25);
+    background: #2d2616;
     flex-shrink: 0;
 }
 
@@ -96,7 +96,7 @@ h2 {
     margin: 0 0 18px;
     padding-bottom: 8px;
     border-bottom: 2px solid var(--light);
-    color: var(--accent);
+    color: var(--ink);
     font-size: 1.1rem;
     text-transform: uppercase;
     letter-spacing: .08em;
@@ -118,7 +118,7 @@ p {
 }
 
 .date {
-    color: var(--accent);
+    color: var(--ink);
     font-size: .9rem;
     font-weight: bold;
 }
@@ -142,8 +142,8 @@ li {
 .tag {
     padding: 7px 12px;
     border-radius: 20px;
-    background: #e0ecff;
-    color: var(--accent-dark);
+    background: var(--accent);
+    color: var(--ink);
     font-size: .9rem;
     font-weight: 600;
 }
@@ -200,5 +200,5 @@ a {
 }
 
 .hiperExp {
-    color: #2563eb;
+    color: var(--ink);
 }
