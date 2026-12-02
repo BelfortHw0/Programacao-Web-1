@@ -38,7 +38,7 @@ Depois da primeira execução bem-sucedida, ele ficará disponível em:
 
 https://belforthw0.github.io/Programacao-Web-1/
 
-O repositório permanece privado; a publicação depende de o plano da conta permitir GitHub Pages para repositórios privados.
+O repositório e o site são públicos; o código, o histórico e as informações exibidas no site podem ser acessados por qualquer pessoa.
 
 ## Status
 
