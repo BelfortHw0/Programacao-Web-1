@@ -1,0 +1,194 @@
+:root {
+    --black: #090909;
+    --dark: #171311;
+    --brown: #302019;
+    --wine: #681C19;
+    --red: #A33225;
+    --amber: #C87535;
+    --gold: #D9A45B;
+    --cream: #E8DCC8;
+    --muted: #93877C;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    padding: clamp(1rem, 4vw, 3rem);
+    place-items: center;
+    color: var(--cream);
+    background-color: var(--black);
+    background:
+        radial-gradient(ellipse at 70% 20%, rgba(104, 28, 25, 0.22), transparent 50%),
+        linear-gradient(135deg, var(--dark), var(--black) 75%);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+body.pagina-interativa {
+    background-image: none;
+}
+
+.cartao {
+    width: min(100%, 42rem);
+    padding: clamp(1.5rem, 5vw, 2.5rem);
+    border: 1px solid var(--brown);
+    border-radius: 1rem;
+    background-color: rgba(23, 19, 17, 0.94);
+    box-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    color: var(--gold);
+    font-family: Georgia, serif;
+}
+
+form {
+    margin: 0;
+}
+
+label {
+    display: block;
+    margin: 0 0 0.45rem;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    min-height: 2.5rem;
+    padding: 0.5rem 0.65rem;
+    border: 1px solid var(--muted);
+    border-radius: 0.35rem;
+    color: var(--cream);
+    background-color: var(--dark);
+    font: inherit;
+}
+
+button {
+    min-height: 2.5rem;
+    margin: 0.25rem;
+    padding: 0.5rem 0.85rem;
+    border: 0;
+    border-radius: 0.35rem;
+    color: var(--cream);
+    background-color: var(--wine);
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+button:hover {
+    background-color: var(--red);
+    transform: translateY(-1px);
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 2px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0.65rem 0;
+    padding: 0.35rem 0.5rem 0.35rem 0.85rem;
+    border: 1px solid var(--brown);
+    border-radius: 0.5rem;
+    background-color: rgba(48, 32, 25, 0.55);
+}
+
+#formPalavra {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem 0.75rem;
+    align-items: end;
+}
+
+#formPalavra label {
+    grid-column: 1 / -1;
+}
+
+#formPalavra button,
+#formLogin button {
+    margin: 0;
+}
+
+#listaPalavras {
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+#listaPalavras button {
+    min-width: 2.25rem;
+    min-height: 2.25rem;
+    padding: 0.35rem;
+    background-color: var(--brown);
+}
+
+#listaPalavras button:hover {
+    background-color: var(--red);
+}
+
+#formLogin > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+#formLogin input {
+    max-width: 26rem;
+}
+
+#formLogin span {
+    min-height: 1.5rem;
+}
+
+#mensagemLogin {
+    min-height: 1.5rem;
+    margin-bottom: 0;
+    color: #9bd4a8;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.acoes button {
+    margin: 0;
+}
+
+#novoTitulo {
+    max-width: 28rem;
+}
+
+@media (max-width: 34rem) {
+    #formPalavra {
+        grid-template-columns: 1fr;
+    }
+
+    #formPalavra label {
+        grid-column: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

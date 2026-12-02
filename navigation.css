@@ -1,0 +1,22 @@
+.botao-inicio {
+    display: inline-block;
+    margin: 12px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    color: #ffffff;
+    background: #681c19;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao-inicio:hover {
+    background: #a33225;
+}
+
+.botao-inicio:focus-visible {
+    outline: 2px solid #d9a45b;
+    outline-offset: 3px;
+}

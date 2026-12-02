@@ -31,6 +31,15 @@ git clone https://github.com/BelfortHw0/Programacao-Web-1.git
 
 Também é possível utilizar o **Live Server** no VS Code para visualizar as páginas durante o desenvolvimento.
 
+## Publicação no GitHub Pages
+
+O site é publicado automaticamente pelo GitHub Actions quando há um push para a branch `main`.
+Depois da primeira execução bem-sucedida, ele ficará disponível em:
+
+https://belforthw0.github.io/Programacao-Web-1/
+
+O repositório permanece privado; a publicação depende de o plano da conta permitir GitHub Pages para repositórios privados.
+
 ## Status
 
 Projeto em desenvolvimento para a disciplina de Programação Web 1.
